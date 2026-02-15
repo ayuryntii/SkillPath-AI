@@ -1,0 +1,94 @@
+{
+    "roles": {
+        "admin": {
+            "label": "Admin",
+            "dashboard": "admin/index.php",
+            "menu": [
+                {
+                    "title": "Dashboard",
+                    "url": "admin/index.php",
+                    "icon": "layout-dashboard"
+                },
+                {
+                    "title": "Kelola User",
+                    "url": "admin/users.php",
+                    "icon": "users"
+                },
+                {
+                    "title": "Rekomendasi",
+                    "url": "admin/mahasiswa_rekomendasi.php",
+                    "icon": "clipboard-list"
+                },
+                {
+                    "title": "Settings",
+                    "url": "admin/settings.php",
+                    "icon": "settings"
+                }
+            ]
+        },
+        "mahasiswa": {
+            "label": "Mahasiswa",
+            "dashboard": "mahasiswa/dashboard.php",
+            "menu": [
+                {
+                    "title": "Dashboard",
+                    "url": "mahasiswa/dashboard.php",
+                    "icon": "layout-dashboard"
+                },
+                {
+                    "title": "Assessment",
+                    "url": "mahasiswa/assessment.php",
+                    "icon": "file-text"
+                },
+                {
+                    "title": "Rekomendasi",
+                    "url": "mahasiswa/rekomendasi.php",
+                    "icon": "help-circle"
+                },
+                {
+                    "title": "Learning Path",
+                    "url": "mahasiswa/learning_path.php",
+                    "icon": "graduation-cap"
+                },
+                {
+                    "title": "Profil",
+                    "url": "mahasiswa/profile.php",
+                    "icon": "user"
+                }
+            ]
+        },
+        "dosen": {
+            "label": "Dosen",
+            "dashboard": "dosen/index.php",
+            "menu": [
+                {
+                    "title": "Dashboard",
+                    "url": "dosen/index.php",
+                    "icon": "layout-dashboard"
+                }
+            ]
+        },
+        "kaprodi": {
+            "label": "Kaprodi",
+            "dashboard": "kaprodi/index.php",
+            "menu": [
+                {
+                    "title": "Dashboard",
+                    "url": "kaprodi/index.php",
+                    "icon": "layout-dashboard"
+                }
+            ]
+        },
+        "dekan": {
+            "label": "Dekan",
+            "dashboard": "dekan/index.php",
+            "menu": [
+                {
+                    "title": "Dashboard",
+                    "url": "dekan/index.php",
+                    "icon": "layout-dashboard"
+                }
+            ]
+        }
+    }
+}
